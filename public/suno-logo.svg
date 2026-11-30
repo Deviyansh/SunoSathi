@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="48" fill="#0358A0" />
+  <circle cx="50" cy="50" r="40" fill="#026FC5" opacity="0.6"/>
+  <!-- Sound waves -->
+  <path d="M22 50 C22 42, 28 36, 32 36" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M16 50 C16 36, 26 26, 34 26" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M78 50 C78 42, 72 36, 68 36" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M84 50 C84 36, 74 26, 66 26" stroke="#FEF3C7" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- Central glowing microphone & caring heart/hand emblem -->
+  <rect x="42" y="28" width="16" height="28" rx="8" fill="#FFFFFF"/>
+  <path d="M35 44 C35 55, 65 55, 65 44" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="50" y1="56" x2="50" y2="70" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="38" y1="70" x2="62" y2="70" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Little heart badge indicating care -->
+  <circle cx="68" cy="68" r="14" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M68 64 C66 62, 63 63, 63 66 C63 70, 68 73, 68 73 C68 73, 73 70, 73 66 C73 63, 70 62, 68 64 Z" fill="#FFFFFF"/>
+</svg>
